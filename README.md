@@ -18,7 +18,7 @@ push to the main branch
 
 pull_request events
 
- Pipeline Stages
+🚀 Pipeline Stages
 
 Source Code Checkout
 
@@ -28,7 +28,7 @@ Build & Package
 
 Builds Docker images for microservices
 
-Tags images with commit SHA for traceability
+Tags images with commit 
 
 Container Registry Push
 
@@ -47,6 +47,8 @@ Post-Deployment Validation
 Verifies pod health and service availability
 ecrets Management
 
+🔐 Secrets Management
+
 GitHub Secrets used for:
 
 Registry credentials
@@ -54,21 +56,4 @@ Registry credentials
 AWS access keys
 
 No sensitive information committed to source control
-Container Registry Push
-
-Pushes images to a container registry (Docker Hub)
-
-Uses GitHub Secrets for secure authentication
-
-Kubernetes Deployment
-
-Deploys updated images to AWS EKS
-
-Uses Helm for Kubernetes resource management
-
-Post-Deployment Validation
-
-Verifies pod health and service availability
-ecrets Management
-
 
