@@ -32,7 +32,7 @@ Tags images with commit SHA for traceability
 
 Container Registry Push
 
-Pushes images to a container registry (Docker Hub / ECR)
+Pushes images to a container registry (Docker Hub )
 
 Uses GitHub Secrets for secure authentication
 
@@ -56,7 +56,7 @@ AWS access keys
 No sensitive information committed to source control
 Container Registry Push
 
-Pushes images to a container registry (Docker Hub / ECR)
+Pushes images to a container registry (Docker Hub)
 
 Uses GitHub Secrets for secure authentication
 
@@ -71,10 +71,4 @@ Post-Deployment Validation
 Verifies pod health and service availability
 ecrets Management
 
-GitHub Secrets used for:
 
-Registry credentials
-
-AWS access keys
-
-No sensitive information committed to source control
